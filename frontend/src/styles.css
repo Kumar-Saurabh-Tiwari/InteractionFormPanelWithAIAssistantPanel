@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #f3f5f8;
+  --panel: #ffffff;
+  --text: #1f2937;
+  --muted: #5f6b7a;
+  --line: #d6dde6;
+  --primary: #0b72e7;
+  --primary-dark: #075dc0;
+  --hint: #dff4ff;
+  --success: #dff7e5;
+  --error: #fde7ea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 10% 0%, #e9f3ff, #f3f5f8 45%), var(--bg);
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: 1.5rem;
+}
+
+.top-bar {
+  margin-bottom: 1rem;
+}
+
+.top-bar h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.split-layout {
+  display: grid;
+  grid-template-columns: 1.9fr 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.panel h2 {
+  margin: 0 0 1rem;
+  font-size: 1.8rem;
+}
+
+.grid {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.two-col {
+  grid-template-columns: 1fr 1fr;
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.9rem;
+}
+
+.field label {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.field input,
+.field textarea {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.7rem 0.75rem;
+  font-size: 1rem;
+  background: #f8fafc;
+  color: var(--text);
+}
+
+.panel-form {
+  max-height: calc(100vh - 8rem);
+  overflow: auto;
+}
+
+.inline-link {
+  border: none;
+  background: transparent;
+  color: var(--primary);
+  padding: 0;
+  margin: 0 0 1rem;
+  font-weight: 500;
+}
+
+.section-block {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 0.85rem 0;
+  margin-bottom: 0.9rem;
+}
+
+.section-block h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.05rem;
+}
+
+.input-with-button {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+}
+
+button.mini {
+  border-radius: 10px;
+  padding: 0.45rem 0.7rem;
+  font-size: 0.9rem;
+}
+
+.sentiment-row {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.sentiment-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 500;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.6rem;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.7rem 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+button.primary:hover {
+  background: var(--primary-dark);
+}
+
+button.ghost {
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.status-note {
+  color: #0d6832;
+  font-weight: 600;
+}
+
+.assistant-header h2 {
+  color: var(--primary);
+  font-size: 1.8rem;
+  margin-bottom: 0.2rem;
+}
+
+.assistant-header p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.hint-box {
+  margin-top: 1rem;
+  padding: 0.85rem;
+  border-radius: 10px;
+  background: var(--hint);
+  border: 1px solid #bddff3;
+  line-height: 1.45;
+}
+
+.chat-stream {
+  margin-top: 0.9rem;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 0.9rem 0;
+  display: grid;
+  gap: 0.75rem;
+  min-height: 290px;
+  max-height: 420px;
+  overflow-y: auto;
+}
+
+.chat-bubble {
+  border-radius: 10px;
+  padding: 0.75rem 0.85rem;
+  line-height: 1.4;
+  animation: rise 0.22s ease-out;
+}
+
+.chat-bubble.user {
+  background: #eef2f6;
+  border-left: 4px solid var(--primary);
+}
+
+.chat-bubble.assistant {
+  background: #f8fdf8;
+  border-left: 4px solid #22a35a;
+}
+
+.success-box {
+  margin-top: 0.8rem;
+  background: var(--success);
+  border: 1px solid #bdecc8;
+  border-radius: 10px;
+  padding: 0.8rem;
+  line-height: 1.4;
+}
+
+.error-box {
+  margin-top: 0.8rem;
+  background: var(--error);
+  border: 1px solid #f4bcc4;
+  border-radius: 10px;
+  padding: 0.8rem;
+}
+
+.chat-input {
+  margin-top: 0.9rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.6rem;
+}
+
+.chat-input input {
+  border: 2px solid #2f3d52;
+  border-radius: 16px;
+  padding: 0.8rem 0.9rem;
+  font-size: 1rem;
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(6px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 980px) {
+  .split-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .panel h2,
+  .assistant-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+}
