@@ -53,8 +53,6 @@ The LangGraph agent is the orchestration layer that:
 5. suggest_follow_up
 - Purpose: Recommend next best action for field reps after interaction.
 
-6. compliance_check
-- Purpose: Flag possible compliance cues (adverse-event signal, voice-note consent needs).
 
 ## 5. Mandatory Scenarios Supported
 
